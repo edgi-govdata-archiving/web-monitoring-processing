@@ -25,7 +25,7 @@ dependencies = [
     # purely about Python compatibility, so we are safe at least until 5.0.
     "python-dateutil >=2.9,<5.0",
     "lxml >=5.0.0,<7",
-    "pypdf[crypto] >=6.16.2,<7.2.0",
+    "pypdf[crypto] >=7.1.1,<7.2.0",
     "PyYAML ~=6.0.2",
     "sentry-sdk >=2.53,<2.74",
     "requests >=2.33.1,<2.35.0",
