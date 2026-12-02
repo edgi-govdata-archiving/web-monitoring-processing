@@ -61,7 +61,7 @@ test = [
     "coverage ~=7.17.0",
     "pyflakes ~=4.1.0",
     "pytest ~=9.2.0",
-    "vcrpy ~=8.4.0",
+    "vcrpy >=8.4,<9.5",
     "requests-mock ~=1.12.1",
 ]
 
