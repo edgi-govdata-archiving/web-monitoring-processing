@@ -60,7 +60,7 @@ docs = [
 test = [
     "coverage ~=7.17.0",
     "pyflakes ~=4.1.0",
-    "pytest >=9.0.1,<9.3.0",
+    "pytest ~=9.2.0",
     "vcrpy ~=8.4.0",
     "requests-mock ~=1.12.1",
 ]
