@@ -51,7 +51,7 @@ dev = [
 # Pythoon versions, so you have to install them in a separate environment from
 # the other dev dependencies.
 docs = [
-    "ipython >=8.5,<10.0",
+    "ipython ~=9.19",
     "numpydoc ~=1.5",
     "sphinx ~=9.0.0",
     "sphinx_rtd_theme ~=3.1.0",
