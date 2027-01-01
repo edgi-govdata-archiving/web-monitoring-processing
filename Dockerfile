@@ -1,5 +1,5 @@
 # Base Image  -----------------------------------------------------------------
-FROM python:3.15.1-slim-trixie AS base
+FROM python:3.15.3-slim-trixie AS base
 
 LABEL org.opencontainers.image.title="web-monitoring-processing" \
       org.opencontainers.image.description="Python Tools for EDGI Web Monitoring" \
