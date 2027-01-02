@@ -58,7 +58,7 @@ docs = [
 ]
 # For running tests.
 test = [
-    "coverage ~=7.17.0",
+    "coverage ~=7.18.0",
     "pyflakes ~=4.1.0",
     "pytest ~=9.2.0",
     "vcrpy ~=10.0.0",
